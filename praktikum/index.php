@@ -17,11 +17,11 @@ function merge(&$nums1, $m, $nums2, $n) {
 }
 
 function printExample($exampleNumber, $nums1, $m, $nums2, $n) {
-    echo "Emxample $exampleNumber:<br>";
+    echo "Example $exampleNumber:<br>";
     echo "nums1 = [" . implode(", ", $nums1) . "]<br>";
     echo "nums2 = [" . implode(", ", $nums2) . "]<br>";
     
-    $original_nums1 = array_slice($nums1, 0, $m);
+    $original = array_slice($nums1, 0, $m);
     merge($nums1, $m, $nums2, $n);
     $output = [];
     foreach ($nums1 as $num) {
